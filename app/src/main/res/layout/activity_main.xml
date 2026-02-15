@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Панель выбора языка -->
+    <LinearLayout
+        android:id="@+id/langPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <Button android:id="@+id/btnRu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RU" android:layout_margin="4dp" style="?attr/materialButtonOutlinedStyle"/>
+        <Button android:id="@+id/btnEn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EN" android:layout_margin="4dp" style="?attr/materialButtonOutlinedStyle"/>
+        <Button android:id="@+id/btnFr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FR" android:layout_margin="4dp" style="?attr/materialButtonOutlinedStyle"/>
+    </LinearLayout>
+
+    <!-- Фильтры категорий -->
+    <RadioGroup
+        android:id="@+id/filterGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/langPanel">
+
+        <RadioButton android:id="@+id/radioBreakfast" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cat_breakfast" android:checked="true"/>
+        <RadioButton android:id="@+id/radioLunch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cat_lunch" android:layout_marginHorizontal="8dp"/>
+        <RadioButton android:id="@+id/radioDinner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cat_dinner"/>
+    </RadioGroup>
+
+    <!-- Область рецепта с поддержкой прокрутки (ScrollView обеспечивает адаптивность при повороте) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/filterGroup"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <!-- Название блюда -->
+            <TextView
+                android:id="@+id/recipeTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="?android:attr/textColorPrimary"
+                android:text="@string/recipe_placeholder_title" />
+
+            <!-- Разделитель -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="12dp"
+                android:background="?android:attr/listDivider" />
+
+            <!-- Ингредиенты (Заголовок) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:text="Ингредиенты / Ingredients:" />
+
+            <TextView
+                android:id="@+id/recipeIngredients"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textSize="16sp"
+                android:text="..." />
+
+            <!-- Шаги приготовления (Заголовок) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:text="Инструкция / Steps:" />
+
+            <TextView
+                android:id="@+id/recipeSteps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:text="..." />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Assistant Culinaire</string>
+    <string name="cat_breakfast">Petit-déjeuner</string>
+    <string name="cat_lunch">Déjeuner</string>
+    <string name="cat_dinner">Dîner</string>
+    <string name="recipe_placeholder_title">Choisir une catégorie</string>
+    <string name="recipe_placeholder_text">La recette apparaîtra ici...</string>
+    <string name="recipe_breakfast">Recette du petit-déjeuner: Flocons d\'avoine aux fruits.</string>
+    <string name="recipe_lunch">Recette du déjeuner: Soupe de poulet aux nouilles.</string>
+    <string name="recipe_dinner">Recette du dîner: Poisson cuit au four avec des légumes.</string>
+    <string name="ingredients_breakfast">Ingrédients : Flocons d\'avoine (50g), Lait (200ml), Fruits.</string>
+    <string name="steps_breakfast">Étapes : 1. Faire bouillir le lait. 2. Ajouter les flocons. 3. Cuire 5 minutes. 4. Garnir de fruits.</string>
+    <string name="ingredients_lunch">Ingrédients : Filet de poulet (200g), Nouilles (100g), Carottes, Oignons, Épices.</string>
+    <string name="steps_lunch">Étapes : 1. Faire bouillir le bouillon de poulet. 2. Couper et faire frire les légumes. 3. Ajouter les légumes et les nouilles au bouillon. 4. Cuire jusqu\'à tendreté.</string>
+    <string name="ingredients_dinner">Ingrédients : Filet de poisson (300g), Courgette, Poivron, Huile d\'olive.</string>
+    <string name="steps_dinner">Étapes : 1. Couper le poisson et les légumes. 2. Arroser d\'huile et ajouter des épices. 3. Placer dans un plat et cuire 25 minutes à 180 degrés.</string>
+</resources>
