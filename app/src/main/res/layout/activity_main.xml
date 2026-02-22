@@ -36,7 +36,6 @@
         <RadioButton android:id="@+id/radioDinner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cat_dinner"/>
     </RadioGroup>
 
-    <!-- Область рецепта с поддержкой прокрутки (ScrollView обеспечивает адаптивность при повороте) -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -50,7 +49,6 @@
             android:orientation="vertical"
             android:paddingBottom="24dp">
 
-            <!-- Название блюда -->
             <TextView
                 android:id="@+id/recipeTitle"
                 android:layout_width="match_parent"
@@ -60,14 +58,19 @@
                 android:textColor="?android:attr/textColorPrimary"
                 android:text="@string/recipe_placeholder_title" />
 
-            <!-- Разделитель -->
+            <VideoView
+                android:id="@+id/recipeVideo"
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:layout_marginTop="12dp"
+                android:visibility="gone" />
+
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:layout_marginVertical="12dp"
                 android:background="?android:attr/listDivider" />
 
-            <!-- Ингредиенты (Заголовок) -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -83,14 +86,33 @@
                 android:textSize="16sp"
                 android:text="..." />
 
-            <!-- Шаги приготовления (Заголовок) -->
-            <TextView
+            <!-- Горизонтальный блок для заголовка шагов и иконки звука -->
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:textStyle="bold"
-                android:textSize="18sp"
-                android:text="Инструкция / Steps:" />
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:text="Инструкция / Steps:" />
+
+                <!-- ИКОНКА ОЗВУЧКИ -->
+                <ImageButton
+                    android:id="@+id/btnVoice"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Play Voice"
+                    android:scaleType="fitCenter"
+                    android:src="@android:drawable/ic_btn_speak_now"
+                    android:visibility="gone" />
+            </LinearLayout>
 
             <TextView
                 android:id="@+id/recipeSteps"
@@ -103,5 +125,4 @@
 
         </LinearLayout>
     </ScrollView>
-
 </androidx.constraintlayout.widget.ConstraintLayout>
