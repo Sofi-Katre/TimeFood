@@ -1,17 +1,49 @@
 <resources>
     <string name="app_name">Кулинарный помощник</string>
+
     <string name="cat_breakfast">Завтрак</string>
     <string name="cat_lunch">Обед</string>
     <string name="cat_dinner">Ужин</string>
+
     <string name="recipe_placeholder_title">Выберите категорию</string>
     <string name="recipe_placeholder_text">Здесь появится рецепт блюда...</string>
+
     <string name="recipe_breakfast">Рецепт завтрака: Овсянка с фруктами.</string>
     <string name="recipe_lunch">Рецепт обеда: Куриный суп с лапшой.</string>
     <string name="recipe_dinner">Рецепт ужина: Запеченная рыба с овощами.</string>
+
     <string name="ingredients_breakfast">Ингредиенты: Овсянка (50г), Молоко (200мл), Фрукты.</string>
     <string name="steps_breakfast">Шаги: 1. Вскипятите молоко. 2. Добавьте хлопья. 3. Варите 5 минут. 4. Украсьте фруктами.</string>
+
     <string name="ingredients_lunch">Ингредиенты: Куриное филе (200г), Лапша (100г), Морковь, Лук, Специи.</string>
     <string name="steps_lunch">Шаги: 1. Сварите куриный бульон. 2. Нарежьте и обжарьте овощи. 3. Добавьте в бульон овощи и лапшу. 4. Варите до готовности.</string>
+
     <string name="ingredients_dinner">Ингредиенты: Филе рыбы (300г), Кабачок, Болгарский перец, Оливковое масло.</string>
     <string name="steps_dinner">Шаги: 1. Нарежьте рыбу и овощи. 2. Сбрызните маслом и добавьте специи. 3. Выложите в форму и запекайте 25 минут при 180 градусах.</string>
+
+    <!-- Языки -->
+    <string name="lang_ru">RU</string>
+    <string name="lang_en">EN</string>
+    <string name="lang_fr">FR</string>
+
+    <!-- Заголовки -->
+    <string name="ingredients_title">Ингредиенты</string>
+    <string name="steps_title">Инструкция</string>
+    <string name="timers_title">Таймеры</string>
+
+    <!-- Таймер -->
+    <string name="seconds">сек</string>
+
+    <string name="timer_default">00:00</string>
+    <string name="timer_second">01:10</string>
+    <string name="timer_third">00:45</string>
+
+    <!-- Кнопки -->
+    <string name="start">СТАРТ</string>
+    <string name="pause">ПАУЗА</string>
+    <string name="reset">СБРОС</string>
+
+    <!-- Голос -->
+    <string name="voice_button">Озвучить рецепт</string>
+
 </resources>

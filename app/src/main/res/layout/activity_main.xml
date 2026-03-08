@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -7,121 +8,315 @@
     android:layout_height="match_parent"
     android:padding="16dp">
 
-    <!-- Панель выбора языка -->
     <LinearLayout
-        android:id="@+id/langPanel"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
         android:gravity="center"
+        android:id="@+id/langPanel"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
         app:layout_constraintTop_toTopOf="parent">
 
-        <Button android:id="@+id/btnRu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RU" android:layout_margin="4dp" style="?attr/materialButtonOutlinedStyle"/>
-        <Button android:id="@+id/btnEn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EN" android:layout_margin="4dp" style="?attr/materialButtonOutlinedStyle"/>
-        <Button android:id="@+id/btnFr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FR" android:layout_margin="4dp" style="?attr/materialButtonOutlinedStyle"/>
+        <Button
+            style="?attr/materialButtonOutlinedStyle"
+            android:id="@+id/btnRu"
+            android:layout_height="wrap_content"
+            android:layout_margin="4dp"
+            android:layout_width="wrap_content"
+            android:text="RU"/>
+
+        <Button
+            style="?attr/materialButtonOutlinedStyle"
+            android:id="@+id/btnEn"
+            android:layout_height="wrap_content"
+            android:layout_margin="4dp"
+            android:layout_width="wrap_content"
+            android:text="EN"/>
+
+        <Button
+            style="?attr/materialButtonOutlinedStyle"
+            android:id="@+id/btnFr"
+            android:layout_height="wrap_content"
+            android:layout_margin="4dp"
+            android:layout_width="wrap_content"
+            android:text="FR"/>
     </LinearLayout>
 
-    <!-- Фильтры категорий -->
     <RadioGroup
-        android:id="@+id/filterGroup"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
         android:gravity="center"
+        android:id="@+id/filterGroup"
+        android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
         app:layout_constraintTop_toBottomOf="@id/langPanel">
 
-        <RadioButton android:id="@+id/radioBreakfast" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cat_breakfast" android:checked="true"/>
-        <RadioButton android:id="@+id/radioLunch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cat_lunch" android:layout_marginHorizontal="8dp"/>
-        <RadioButton android:id="@+id/radioDinner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cat_dinner"/>
+        <RadioButton
+            android:checked="true"
+            android:id="@+id/radioBreakfast"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="@string/cat_breakfast"/>
+
+        <RadioButton
+            android:id="@+id/radioLunch"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="8dp"
+            android:layout_width="wrap_content"
+            android:text="@string/cat_lunch"/>
+
+        <RadioButton
+            android:id="@+id/radioDinner"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="@string/cat_dinner"/>
     </RadioGroup>
 
     <ScrollView
-        android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_marginTop="16dp"
-        app:layout_constraintTop_toBottomOf="@id/filterGroup"
-        app:layout_constraintBottom_toBottomOf="parent">
+        android:layout_width="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/filterGroup">
 
         <LinearLayout
-            android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_width="match_parent"
             android:orientation="vertical"
             android:paddingBottom="24dp">
 
             <TextView
                 android:id="@+id/recipeTitle"
-                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:textSize="24sp"
-                android:textStyle="bold"
+                android:layout_width="match_parent"
+                android:text="@string/recipe_placeholder_title"
                 android:textColor="?android:attr/textColorPrimary"
-                android:text="@string/recipe_placeholder_title" />
+                android:textSize="24sp"
+                android:textStyle="bold" />
 
             <VideoView
                 android:id="@+id/recipeVideo"
-                android:layout_width="match_parent"
                 android:layout_height="220dp"
                 android:layout_marginTop="12dp"
+                android:layout_width="match_parent"
                 android:visibility="gone" />
 
             <View
-                android:layout_width="match_parent"
+                android:background="?android:attr/listDivider"
                 android:layout_height="1dp"
                 android:layout_marginVertical="12dp"
-                android:background="?android:attr/listDivider" />
+                android:layout_width="match_parent" />
 
             <TextView
-                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:textStyle="bold"
+                android:layout_width="match_parent"
+                android:text="Ингредиенты / Ingredients:"
                 android:textSize="18sp"
-                android:text="Ингредиенты / Ingredients:" />
+                android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/recipeIngredients"
-                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:textSize="16sp"
-                android:text="..." />
-
-            <!-- Горизонтальный блок для заголовка шагов и иконки звука -->
-            <LinearLayout
                 android:layout_width="match_parent"
+                android:text="..."
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:gravity="center_vertical"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:gravity="center_vertical"
+                android:layout_width="match_parent"
                 android:orientation="horizontal">
 
                 <TextView
-                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:textStyle="bold"
+                    android:layout_width="0dp"
+                    android:text="Инструкция / Steps:"
                     android:textSize="18sp"
-                    android:text="Инструкция / Steps:" />
+                    android:textStyle="bold" />
 
-                <!-- ИКОНКА ОЗВУЧКИ -->
                 <ImageButton
-                    android:id="@+id/btnVoice"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
-                    android:contentDescription="Play Voice"
-                    android:scaleType="fitCenter"
+                    android:id="@+id/btnVoice"
+                    android:layout_height="48dp"
+                    android:layout_width="48dp"
                     android:src="@android:drawable/ic_btn_speak_now"
                     android:visibility="gone" />
             </LinearLayout>
 
             <TextView
                 android:id="@+id/recipeSteps"
-                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:textSize="16sp"
+                android:layout_width="match_parent"
                 android:lineSpacingExtra="4dp"
-                android:text="..." />
+                android:text="..."
+                android:textSize="16sp" />
+
+            <View
+                android:background="?android:attr/listDivider"
+                android:layout_height="2dp"
+                android:layout_marginVertical="20dp"
+                android:layout_width="match_parent" />
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:layout_width="match_parent"
+                android:text="Таймеры / Timers:"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <!-- Таймер 1 (с вводом) -->
+            <LinearLayout
+                android:background="#15000000"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:layout_width="match_parent"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent">
+
+                    <EditText
+                        android:hint="сек"
+                        android:id="@+id/etTime1"
+                        android:inputType="number"
+                        android:layout_height="wrap_content"
+                        android:layout_width="80dp" />
+
+                    <TextView
+                        android:gravity="center"
+                        android:id="@+id/tvDisplay1"
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:text="00:00"
+                        android:textColor="#000000"
+                        android:textSize="28sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent">
+
+                    <Button
+                        android:id="@+id/btnStart1"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:text="START" />
+
+                    <Button
+                        android:id="@+id/btnPause1"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:text="PAUSE" />
+
+                    <Button
+                        android:id="@+id/btnReset1"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:text="RESET" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Таймер 2 -->
+            <LinearLayout
+                android:background="#15000000"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:layout_width="match_parent"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:gravity="center"
+                    android:id="@+id/tvDisplay2"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:text="01:10"
+                    android:textColor="#000000"
+                    android:textSize="28sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent">
+
+                    <Button
+                        android:id="@+id/btnStart2"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:text="START" />
+
+                    <Button
+                        android:id="@+id/btnPause2"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:text="PAUSE" />
+
+                    <Button
+                        android:id="@+id/btnReset2"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:text="RESET" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Таймер 3 -->
+            <LinearLayout
+                android:background="#15000000"
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:gravity="center"
+                    android:id="@+id/tvDisplay3"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:text="00:45"
+                    android:textColor="#000000"
+                    android:textSize="28sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent">
+
+                    <Button
+                        android:id="@+id/btnStart3"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:text="START" />
+
+                    <Button
+                        android:id="@+id/btnPause3"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:text="PAUSE" />
+
+                    <Button
+                        android:id="@+id/btnReset3"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:text="RESET" />
+                </LinearLayout>
+            </LinearLayout>
 
         </LinearLayout>
     </ScrollView>

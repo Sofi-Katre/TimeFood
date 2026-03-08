@@ -1,17 +1,49 @@
 <resources>
     <string name="app_name">Cooking Assistant</string>
+
     <string name="cat_breakfast">Breakfast</string>
     <string name="cat_lunch">Lunch</string>
     <string name="cat_dinner">Dinner</string>
+
     <string name="recipe_placeholder_title">Select category</string>
     <string name="recipe_placeholder_text">Recipe will appear here...</string>
+
     <string name="recipe_breakfast">Breakfast recipe: Oatmeal with fruits.</string>
     <string name="recipe_lunch">Lunch recipe: Chicken noodle soup.</string>
     <string name="recipe_dinner">Dinner recipe: Baked fish with vegetables.</string>
+
     <string name="ingredients_breakfast">Ingredients: Oatmeal (50g), Milk (200ml), Fruits.</string>
     <string name="steps_breakfast">Steps: 1. Boil the milk. 2. Add oats. 3. Cook for 5 minutes. 4. Garnish with fruits.</string>
+
     <string name="ingredients_lunch">Ingredients: Chicken fillet (200g), Noodles (100g), Carrots, Onions, Spices.</string>
-    <string name="steps_lunch">Steps: 1. Boil the chicken broth. 2. Chop and fry the vegetables. 3. Add vegetables and noodles to the broth. 4. Cook until tender.</string>
+    <string name="steps_lunch">Steps: 1. Boil the chicken broth. 2. Chop and fry the vegetables. 3. Add vegetables and noodles to the broth. 4. Cook until ready.</string>
+
     <string name="ingredients_dinner">Ingredients: Fish fillet (300g), Zucchini, Bell pepper, Olive oil.</string>
-    <string name="steps_dinner">Steps: 1. Cut the fish and vegetables. 2. Drizzle with oil and add spices. 3. Place in a baking dish and bake for 25 minutes at 180 degrees.</string>
+    <string name="steps_dinner">Steps: 1. Cut the fish and vegetables. 2. Drizzle with oil and add spices. 3. Place in a baking dish and bake for 25 minutes at 180°C.</string>
+
+    <!-- Languages -->
+    <string name="lang_ru">RU</string>
+    <string name="lang_en">EN</string>
+    <string name="lang_fr">FR</string>
+
+    <!-- Titles -->
+    <string name="ingredients_title">Ingredients</string>
+    <string name="steps_title">Steps</string>
+    <string name="timers_title">Timers</string>
+
+    <!-- Timer -->
+    <string name="seconds">sec</string>
+
+    <string name="timer_default">00:00</string>
+    <string name="timer_second">01:10</string>
+    <string name="timer_third">00:45</string>
+
+    <!-- Buttons -->
+    <string name="start">START</string>
+    <string name="pause">PAUSE</string>
+    <string name="reset">RESET</string>
+
+    <!-- Voice -->
+    <string name="voice_button">Play voice</string>
+
 </resources>
